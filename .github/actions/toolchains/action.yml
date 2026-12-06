@@ -4,6 +4,10 @@ description: Install every compiler and runtime the benchmark builds against.
 runs:
   using: composite
   steps:
+    - uses: actions/setup-python@v7
+      with:
+        python-version: '3.15'
+
     - shell: bash
       run: |
         sudo apt-get update -qq
